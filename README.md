@@ -33,4 +33,4 @@ python emotion_detector.py
 
 ## 👩‍💻 Author
 Chandana Chemuru
-B.Tech CSE (AI & ML) | Sri Venkateswara
+B.Tech CSE (AI & ML) | Sri Venkateswara college of Engineering,Tirupati
